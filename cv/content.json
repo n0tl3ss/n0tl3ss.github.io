@@ -20,7 +20,7 @@
         },
         {
           "kind": "tagline",
-          "html": "<b>Senior Software Engineer · Backend, Platform &amp; Cloud · Java, Python, Go · Remote-ready (CET)</b>",
+          "html": "<b>Senior Software Engineer · Backend, Platform &amp; Cloud · Java, Python · Remote-ready (CET)</b>",
           "size": 11.52,
           "color": "#0f4a40",
           "x": 42.96,
@@ -56,7 +56,7 @@
         },
         {
           "kind": "paragraph",
-          "html": "Software engineer with 8+ years building Java, Python and Go services, APIs and frameworks. At Oracle I added HTTP and gRPC tracing to Micronaut. The role has been remote since I joined in 2022, with teammates around the world. At Seven Bridges I built billing services and a Go service for sharing credentials through Vault.",
+          "html": "Software engineer with 8+ years building Java and Python services, APIs and frameworks. At Oracle I added HTTP and gRPC tracing to Micronaut. The role has been remote since I joined in 2022, with teammates around the world. At Seven Bridges I built billing services and a Go service for sharing credentials through Vault.",
           "size": 10.56,
           "color": "#1f2a2e",
           "x": 42.96,
@@ -240,7 +240,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Split pricing and charging into Java services that applied customer-specific rates to RabbitMQ egress events in near real time.",
+          "html": "Split a large billing service into Java pricing and charging services that applied customer-specific rates to RabbitMQ egress events in near real time.",
           "size": 10.56,
           "color": "#1f2a2e",
           "x": 57.96,
@@ -264,7 +264,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Extended <link href=\"https://docs.sevenbridges.com/docs/integrate-your-web-application\" color=\"#124c43\"><u>OAuth 2.0</u></link> support so developers could build web apps that call the Seven Bridges API on users’ behalf.",
+          "html": "Improved <link href=\"https://docs.sevenbridges.com/docs/integrate-your-web-application\" color=\"#124c43\"><u>OAuth 2.0</u></link> single sign-on so custom web apps could call the Seven Bridges API on users’ behalf.",
           "size": 10.56,
           "color": "#1f2a2e",
           "x": 57.96,
@@ -274,7 +274,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Automated idle EC2 shutdowns and built a Go/MongoDB service for targeted and platform-wide notices.",
+          "html": "Built Go services for sharing secrets through HashiCorp Vault, shutting down idle EC2 test environments and sending platform notices.",
           "size": 10.56,
           "color": "#1f2a2e",
           "x": 57.96,
@@ -324,7 +324,7 @@
         },
         {
           "kind": "label",
-          "html": "<b>Backend:</b> Java, Python, Go, SQL, Micronaut, Netty, GraalVM, PostgreSQL",
+          "html": "<b>Backend:</b> Java, Python, SQL, Go, Micronaut, Netty, GraalVM, PostgreSQL",
           "size": 10.56,
           "color": "#1f2a2e",
           "x": 42.96,
@@ -480,7 +480,7 @@
         },
         {
           "kind": "tagline",
-          "html": "<b>Senior Software Engineer · Backend, Platform &amp; Cloud · Java, Python, Go · Remote-ready (CET)</b>",
+          "html": "<b>Senior Software Engineer · Backend, Platform &amp; Cloud · Java, Python · Remote-ready (CET)</b>",
           "size": 12.0,
           "color": "#0f4a40",
           "x": 48.0,
@@ -516,7 +516,7 @@
         },
         {
           "kind": "paragraph",
-          "html": "Software engineer with 8+ years building backend microservices, REST APIs and developer frameworks in Java, Python and Go. At Oracle, I added HTTP and gRPC tracing to Micronaut and integrated Kubernetes workload identity with Oracle Cloud. The role has been remote since I joined in 2022, with teammates around the world. At Seven Bridges, I built usage-based billing services and a Go service for sharing credentials through Vault.",
+          "html": "Software engineer with 8+ years building backend microservices, REST APIs and developer frameworks in Java and Python. At Oracle, I added HTTP and gRPC tracing to Micronaut and integrated Kubernetes workload identity with Oracle Cloud. The role has been remote since I joined in 2022, with teammates around the world. At Seven Bridges, I built usage-based billing services and a Go service for sharing credentials through Vault.",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 48.0,
@@ -924,7 +924,7 @@
         },
         {
           "kind": "meta",
-          "html": "Platform infrastructure and backend services in Java, Python and Go",
+          "html": "Core platform infrastructure and backend services in Java (Jersey, Guice, Hibernate, JDBI, Jackson), Python (Django) and Go (chi)",
           "size": 9.6,
           "color": "#0f4a40",
           "x": 48.0,
@@ -936,7 +936,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Split pricing and charging into Java services. Charging consumed egress events from RabbitMQ and applied customer-specific rates in near real time. Pricing notified charging when a cached rate card changed. Built the billing administration gateway and Go HTTP clients.",
+          "html": "Split a large billing service into separate Java pricing and charging services. Charging consumed egress events from RabbitMQ and applied customer-specific rates in near real time. Pricing notified charging when a cached rate card changed. Built the billing administration gateway and Go HTTP clients.",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 63.0,
@@ -948,7 +948,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Built a secrets management service in Go with HashiCorp Vault, allowing users to store sensitive credentials and organization administrators to share secrets with authorized members.",
+          "html": "Built a secrets management service in Go with HashiCorp Vault, allowing users to store credentials and API keys, and enterprise and organization administrators to share secrets with their members.",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 63.0,
@@ -972,7 +972,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Extended the platform’s <link href=\"https://docs.sevenbridges.com/docs/integrate-your-web-application\" color=\"#124c43\"><u>OAuth 2.0</u></link> authorization server so developers could build web applications that call the Seven Bridges API on behalf of users.",
+          "html": "Improved single sign-on for custom applications by extending the platform’s <link href=\"https://docs.sevenbridges.com/docs/integrate-your-web-application\" color=\"#124c43\"><u>OAuth 2.0</u></link> authorization server, so developers could build web applications that call the Seven Bridges API on behalf of users (Java, Python).",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 63.0,
@@ -994,7 +994,7 @@
         },
         {
           "kind": "bullet",
-          "html": "Developed a Go and MongoDB messaging service for administrative announcements to anonymous users, registered users or individual recipients.",
+          "html": "Developed a Go and MongoDB messaging service that let administrators announce platform issues to anonymous users, registered users or a single user.",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 63.0,
@@ -1044,7 +1044,7 @@
         },
         {
           "kind": "label",
-          "html": "<b>Languages:</b> Java, Python, Go, SQL",
+          "html": "<b>Languages:</b> Java, Python, SQL, Go",
           "size": 11.04,
           "color": "#1f2a2e",
           "x": 48.0,
