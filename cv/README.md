@@ -1,6 +1,6 @@
 # Public CV source
 
-`content.json` is the editable content and layout for the public one- and two-page English CVs. It follows the Calibri layout of the published CVs at source commit `d6b5c27`. The second page continues the experience section without repeating the contact header. Keep private contact information out of this public source.
+`content.json` is the editable content and layout for the public one- and two-page English CVs. It follows the Calibri layout of the published CVs at source commit `d6b5c27`. The second page continues the experience section without repeating the contact header. Each date follows its title on the same line (since December 2026): text extractors such as poppler read a right-aligned date as a separate column and detach it from the title. Keep private contact information out of this public source.
 
 `render.py` uses ReportLab to produce searchable PDFs with embedded fonts and evidence hyperlinks. Dependencies: Python, ReportLab, and the four Calibri TTF files from Microsoft Word for macOS. Set `CV_FONT_DIR` if they live elsewhere.
 

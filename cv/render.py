@@ -39,9 +39,13 @@ def render(model, output):
                                        leading=block['leading'], textColor=HexColor(block['color']),
                                        splitLongWords=False, allowWidows=0, allowOrphans=0)
                 available = width - left - block['x']
+                html = block['html']
                 if block.get('date'):
-                    available = block['date_x'] - block['x'] - 6
-                paragraph = Paragraph(block['html'], style)
+                    # Inline after the title: poppler and PDFKit read a right-aligned date as a
+                    # separate column and move it away from its title in the extracted text.
+                    html += (f' <font size="{block["date_size"]}" color="#5d685f">'
+                             f'&nbsp;·&nbsp; {block["date"]}</font>')
+                paragraph = Paragraph(html, style)
                 _, h = paragraph.wrap(available, height)
                 baseline = height - top - size
                 if block['kind'] == 'bullet':
@@ -50,10 +54,6 @@ def render(model, output):
                     canvas.setFont('Calibri', size)
                     canvas.drawString(left + 5, baseline, '•')
                 paragraph.drawOn(canvas, block['x'], height - top - h)
-                if block.get('date'):
-                    canvas.setFont('Calibri', block['date_size'])
-                    canvas.setFillColor(HexColor('#5d685f'))
-                    canvas.drawRightString(width - left, baseline, block['date'])
                 if block['kind'] == 'heading':
                     canvas.setStrokeColor(HexColor('#202c30'))
                     canvas.setLineWidth(.5)
